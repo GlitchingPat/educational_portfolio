@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educational Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">Educational Portfolio</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home">
+        <header>
+            <div class="container">
+                <h1>Understanding Information Assurance and Security</h1>
+                <p>The Evolving Threat Landscape: Essential Topics for Proactive Defense</p>
+            </div>
+        </header>
+
+        <div class="container">
+            <section class="intro">
+                <h2>Welcome to My Learning Journey</h2>
+                <p>This portfolio showcases the topics I'm studying and the skills I'm developing. Each section represents a different area of focus in my educational path.</p>
+            </section>
+
+            <section class="topics-section">
+                <h2>Topics & Learning Areas</h2>
+                <div class="topics-grid">
+                    
+                    <div class="topic-card" onclick="openModal('topic1')">
+                        <h3>The Value of IT Security</h3>
+                        <p>The process of ensuring information and controlling risks associated with the usage, processing, storage, and transfer of data, 
+                        including safeguarding user data's confidentiality, integrity, availability, and validity.</p>
+                        <div class="read-more">Click to read more →</div>
+                    </div>
+
+                    <div class="topic-card" onclick="openModal('topic2')">
+                        <h3>Encryption Fundamentals</h3>
+                        <p>The primary goal of encryption is to ensure confidentiality, meaning only authorized parties who possess the correct key can revert 
+                        the ciphertext back to its original plaintext form (a process called decryption).</p>
+                        <div class="read-more">Click to read more →</div>
+                    </div>
+
+                    <div class="topic-card" onclick="openModal('topic3')">
+                        <h3>Web Application Security</h3>
+                        <p>Web security is the practice of protecting websites, web applications, 
+                        and web services from unauthorized access, use, disclosure, disruption, modification, or destruction.</p>
+                        <div class="read-more">Click to read more →</div>
+                    </div>
+
+                    <div class="topic-card" onclick="openModal('topic4')">
+                        <h3>Injection Attacks</h3>
+                        <p>Injection attacks are the most common and critical category of application vulnerabilities 
+                        because they exploit the basic principle of trust. Never trust user input. Validate everything, and assume all input is malicious until proven otherwise.</p>
+                        <div class="read-more">Click to read more →</div>
+                    </div>
+
+                    <div class="topic-card" onclick="openModal('topic5')">
+                        <h3>Network Traffic Analysis</h3>
+                        <p>Capturing, inspecting and understanding how data flows across a network to spot performance issues, detect threats, and troubleshoot problems.</p>
+                        <div class="read-more">Click to read more →</div>
+                        </div>
+                    <div class="topic-card" onclick="openModal('topic6')">
+                        <h3>Email Security Fundamentals</h3>
+                        <p>Email is a system for sending and receiving digital messages over a computer network using electronic devices.</p>
+                        <div class="read-more">Click to read more →</div>
+                    </div>
+
+                    <div class="topic-card" onclick="openModal('topic7')">
+                        <h3>Event Logs</h3>
+                        <p>Event logs serve as the operating system's comprehensive digital diary, automatically recording every significant system occurrence or action,
+                        such as user logins, errors, and any suspicious activity</p>
+                        <div class="read-more">Click to read more →</div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <div class="about-section">
+                <h2>About</h2>
+                <p>This portfolio presents a foundational and practical education in digital defense, covering the essential principles necessary for securing modern digital assets.
+                Goal: To equip readers with a holistic understanding of how to protect systems, data, and communications from modern threats.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <div class="contact-section">
+                <h2>Contact</h2>
+                <p>Feel free to reach out if you'd like to connect or learn more about my work.</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <strong>Email:</strong> patriziarodrigu3z@gmail.com
+                    </div>
+                    <div class="contact-item">
+                        <strong>Facebook:</strong> Pat Rodriguez
+                    </div>
+                    <div class="contact-item">
+                        <strong>GitHub:</strong> github.com/GlitchingPat
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Topic Details -->
+    <div id="topicModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Educational Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Topic content - Add your detailed discussions here
+        const topicContent = {
+            topic1: {
+                title: "Topic Title 1",
+                content: `
+                    <h2>The Value of IT Security</h2>
+                    <h3>The CIA Triad</h3>
+                    <p>is used by security professionals to evaluate risks, design security policies,
+                    and analyze the impact of a security incident.</p>
+                    
+                    <h3>Key Concepts</h3>
+                    <ul>
+                        <li>C - Confidentiality
+                    To prevent unauthorized people from reading or accessing sensitive information. It ensures that data is kept private and secret.</li>
+                        <li>I - Integrity
+                    To ensure the information is accurate, consistent, and trustworthy throughout its entire lifecycle. It prevents unauthorized or improper modification or destruction of data.</li>
+                        <li>A - Availability
+                    To ensure that authorized users can reliably and timely access the information and systems when needed.</li>
+                    </ul>
+                    
+                    <h3>Protection Methods:</h3>
+                    <p>Encryption
+                    - Strong passwords
+                    - Multi-factor authentication (MFA)
+                    - Hashing or checksums                        
+                    - Digital Signatures   
+                    - Version Control   
+                    - Robust Backup and Recovery Processes
+                    - Regular system maintenance    
+                    - Data Backups   
+                    - Disaster recovery plans</p>
+                `
+            },
+            topic2: {
+                title: "Encryption Fundamentals",
+                content: `
+                    <h2>Encryption Fundamentals</h2>
+                    <h3>Principles of Cryptograph</h3>
+                    <p>Encryption    
+                    - Authentication   
+                    - Integrity 
+                    - Non-Repudiation</p>
+                    
+                    <h3>Transport Encryption (In-Transit Encryption)</h3>
+                    <p>Transport encryption is primarily concerned with securing the connection path between a client (your device) and a server.</p>
+
+                    <h3>End-to-end Encryption (E2EE)</h3>
+                    <p>End-to-end encryption is the stronger standard for privacy because it encrypts the data at the true "ends" of the conversation—the sender's device and the recipient's device.</p>
+
+                    <h3>Certificate Authorities and Trusted Root-CAs</h3>
+                    <p>A Certificate Authority (CA) is a regulated entity that acts as a guarantor of identity in the digital world. 
+                    Their primary purpose is to prevent impersonation and establish trust.
+                    The Root Certificate Authority (Root-CA) certificate is the foundation of this trust model.</p>
+                `
+            },
+            topic3: {
+                title: "Web Application Security",
+                content: `
+                    <h2>Web Application Security</h2>
+                    <h3>Component 1: The Protocol (Scheme)</h3>
+                    <p>The protocol (also sometimes called the scheme) specifies the method or rules that your browser and the web server will use to communicate.</p>
+                
+                    <h3>Component 2: The Hostname (Domain Name)</h3>
+                    <p>The hostname (or domain name) identifies the specific server on the internet that hosts the resource. It's like the name of the website or the server's address.</p>
+
+                    <h3>Component 3: The Path</h3>
+                    <p>The path specifies the exact location of the requested resource on the server. It follows the hostname and is separated by forward slashes (/). 
+                    Think of it like the folder structure on a computer leading to a specific file. It can include directories and the filename of the resource (e.g., index.html, image.jpg, products/details.php).</p>
+
+                    <h3>Optional Component: The Port</h3>
+                    <p>A port is a virtual "doorway" on a server that allows different applications or services to run simultaneously.</p>
+
+                    <h3>Optional Component: Query Parameters</h3>
+                    <p>Query parameters are used to send additional information to the server. They typically appear after a question mark ? at the end of the path.</p>
+
+                    <h3>Optional Component: The Fragment (Anchor)</h3>
+                    <p>The fragment (also known as an anchor) identifies a specific section within a web page. It appears after a hash symbol # at the end of the URL.</p>
+                    
+                    <h3>Challenges of modern web applications:</h3>
+                    <p>The Human Factor -
+                    Most users lack the technical expertise to fully understand and navigate the complexities of online security.</p>
+                    <p>The Tangled Architecture - This tangled architecture, where security responsibilities are distributed across both client and server, has led to the emergence of unfamiliar designs and behaviors that have no 
+                    direct equivalents in traditional security models, making it more difficult for security professionals to apply their existing knowledge and expertise.</p>
+                    `
+            },
+            topic4: {
+                title: "Injection Attacks",
+                content: `
+                    <h2>Injection Attacks</h2>
+                    <p>An Injection Attack is a security vulnerability that occurs when an attacker can insert (or "inject") malicious code or commands into an application's data input. 
+                    This untrusted data is then executed by the application as part of a legitimate command or query, compromising the system's security, data integrity, or availability.</p>
+                
+                    <h3>CWE-78 OS Command Injection</h3>
+                    <p>This occurs when an application passes unvalidated user input directly to a system shell command. An attacker can inject arbitrary operating system (OS) commands 
+                    by using shell meta characters to chain their malicious command after the application's intended command.</p>
+
+                    <h3>CWE-89 SQL Injection</h3>
+                    <p>This vulnerability arises when an application constructs a SQL query using unvalidated user input. 
+                    The attacker inserts special characters and SQL keywords that break out of the intended data context and modify the structure of the executed SQL command.</p>
+
+                    <h3>CWE-79 XSS</h3>
+                    <p>This happens when an application includes unvalidated, untrusted data in the HTML output sent to a user's web browser.
+                    An attacker injects malicious client-side script (typically JavaScript) into the web page.</p>
+
+                    <h3>CWE-35 Path Traversal</h3>
+                    <p>Also known as Directory Traversal, this vulnerability allows an attacker to access files or directories that are stored outside the application's intended folder hierarchy.
+                    It occurs when an application uses unvalidated user input to determine the location of a file on the server's file system.</p>
+                    
+                    <h3>Why is it Dangerous?</h3>
+                    <p>Injection attacks are extremely dangerous because they allow an attacker to bypass security controls and manipulate the core logic of an application or its underlying data systems,
+                    potentially leading to data theft, data loss, denial of service, or complete system takeover.</p>
+                    
+                    <h3>Defense</h3>
+                    <p>The primary defense against injection attacks is Input Validation and Data Sanitization, followed by the crucial practice of Parameterized Queries (also known as prepared statements).
+                    By treating all user input as pure data and strictly separating it from executable code, these methods prevent an attacker's embedded commands from being executed by the application or its database.</p>
+                    `
+            },
+            topic5: {
+                title: "Network Traffic Analysis",
+                content: `
+                    <h2>Network Traffic Analysis</h2>
+                    <h3>What is Network Traffic Analysis?</h3>
+                    <p>Network traffic analysis goes beyond packet capture — it's about understanding flows, spotting anomalies and responding quickly. With the right tools and filters you can dissect traffic like a 
+                    forensic analyst and keep networks secure and performant.</p>
+                
+                    <h3>OSI Model — Layer Breakdown</h3>
+                    <p>Layer 1 — Physical: Actual hardware transmission.</p>
+                    <p>Layer 1 — Physical: Actual hardware transmission.</p> <p>Layer 2 — Data Link: Frame transfer between devices.</p> <p>Layer 3 — Network: Routing and addressing (IP).</p>
+                    <p>Layer 4 — Transport: Reliable delivery (TCP/UDP).</p> <p>Layer 5 — Session: Open/close sessions between devices.</p> <p>Layer 6 — Presentation: Data format, encryption, compression.</p>
+                    <p>Layer 7 — Application: User-facing apps (browser, email).</p>
+
+                    <h3>Traffic Analysis Workflow and Analysis Techniques</h3>
+                    <p>Ingest Traffic - Filter the Noise - Analyze & Explore - Detect & Alert </p>
+                    <p>Signature-based, Statistical, Behavioral, Protocol analysis, Retrospective</p>
+                    
+                    <h3>Wireshark Stats & TCP Streams</h3>
+                    <p>Employ statistics to quickly locate critical elements, including the most active devices, protocol usage, and substantial data flows. Next, perform a deep-dive by following TCP streams 
+                    to reconstruct communication sessions, thereby extracting full conversation payloads and transferred artifacts.</p>
+                    `
+            },
+            topic6: {
+                title: "Email Security Fundamentals",
+                content: `
+                    <h2>Email Security Fundamentals</h2>
+                    <p>Electronic mail (email) is a standardized process for the digital transmission and reception of messages between users,
+                    utilizing various electronic devices connected via a computer network.</p>
+                
+                    <h3>How Email Works</h3>
+                    <p>Compose Letter</p> <p>Post Office (SMTP Server)</p> <p>Address Lookup (DNS Server)</p>
+                    <p>Destination Post Office (MX Server)</p> <p>Recipient's Mailbox (User Inbox):</p>
+
+                    <h3>Importance of Email Encryption</h3>
+                    <p>To guarantee the security of sensitive electronic mail, encryption is mandatory. It works by:</p>
+                    <p>Scrambling the message so only the intended recipient with the correct key can read it.</p>
+                    <p>Preventing the exposure of sensitive personal and financial data to interceptors.</p>
+                    <p>Ensuring data is protected at every stage, both while moving across the network and when at rest.</p>
+                    <p>Facilitating compliance with crucial data protection regulations and strengthening trust with all external partners.</p>
+
+                    <h3>Common Threats and Vulnerabilities</h3>
+                    <p>Phishing: Deceptive emails that trick users into giving up sensitive information or downloading malware.</p>
+                    <p>Spear Phishing: Targeted phishing using personalized information to deceive specific individuals.</p>
+                    <p>Malware: Malicious software delivered through email attachments or links.</p>
+                    <p>Email Spoofing: Forging email headers to appear as a trusted source.</p>
+                    <p>Business Email Compromise (BEC): Compromising or impersonating email accounts to initiate fraud.</p>
+                    <p>Social Engineering: Exploiting human psychology to manipulate individuals.</p>
+                    <p>Zero-day Attacks: Attacks exploiting unknown software vulnerabilities.</p>
+                    `
+            },
+            topic7: {
+                title: "Event Logs",
+                content: `
+                    <h2>Event Logs</h2>
+                    <p>A vital component of system monitoring, event logs capture and store significant events and actions, offering a complete record of system activity.
+                    These logs are segmented for clarity: System logs cover hardware and OS operations; Application logs track software behavior; Security logs focus on access and authentication;
+                    and Audit logs detail user and database activity.</p>
+                    
+                    <h3>Contexual Correlation</h3>
+                    <p>One log is never enough. Contextual correlation involves linking data across all security sources (like proxies, EDR, cloud, and threat feeds) to build a full, accurate picture of any activity.</p>
+
+                    <h3>Log Formats & Normalization</h3>
+                    <p>To ensure reliable security analysis and correlation, logs—which naturally occur in multiple formats like JSON, XML, or plain text—must undergo normalization.
+                    This standardization process is necessary to achieve consistent formatting, which is key for efficient parsing and searching across all data sources.</p>
+
+                    <h3>Log Access Tools</h3>
+                    <p>To access log data, analysts use the Event Viewer for graphical filtering, PowerShell for advanced, automated queries,
+                    and CLI tools for fast data extraction and integrating logs into custom scripting pipelines.</p>
+
+                    <h3>Log Collection and SIEM Platforms</h3>
+                    <p>For reliable logging, you must centralize all data for uniform analysis, sync clocks (via NTP) to maintain accurate event timelines, and enforce retention and access controls to protect log integrity.</p>
+                    <p>IBM QRadar — enterprise-grade correlation and offense management.</p>
+                    <p>Azure Sentinel — cloud-native analytics and dashboards.</p>
+                    <p>Splunk — powerful search, dashboards, and apps.</p>
+
+                    <h3>Conclusion</h3>
+                    <p>Event logs are not merely records of system activity; they are the indispensable forensic evidence and the primary early warning system for any digital environment.
+                    By rigorously adhering to best practices—including normalizing formats, utilizing sophisticated access tools, and implementing centralization and strict time synchronization
+                    (NTP)—organizations transform disparate event data into a unified, reliable source of truth. Ultimately, the ability to contextually correlate these logs from every source is what empowers security teams to accurately detect anomalies,
+                    reconstruct attack narratives, and effectively secure their digital assets.</p>
+                `
+            }
+        };
+
+        function openModal(topicId) {
+            const modal = document.getElementById('topicModal');
+            const modalBody = document.getElementById('modalBody');
+            const topic = topicContent[topicId];
+            
+            if (topic) {
+                modalBody.innerHTML = topic.content;
+                modal.style.display = 'block';
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('topicModal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside of it
+        window.onclick = function(event) {
+            const modal = document.getElementById('topicModal');
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
